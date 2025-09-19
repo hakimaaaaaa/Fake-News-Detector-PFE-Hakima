@@ -28,12 +28,7 @@ An AI-powered Fake News Detection System that uses a pre-trained BERT model to c
 * `static/`: Directory containing static files for the React front end
 * `templates/`: Directory containing HTML templates for the React front end
 
-### Setup and Installation
-
-* Clone the repository: `git clone https://github.com/username/AI-Fake-News-Detector.git`
-* Install dependencies: `pip install -r requirements.txt`
-* Start the Flask application: `python app.py`
-* Start the React front end: `npm start`# AI-Fake-News-Detector
+### description
 An AI-powered Fake News Detection System that uses a pre-trained BERT model to classify news articles as "Fake" or "Real." It features a Flask back end for API services and a React-based front end for user interaction. This project demonstrates advanced natural language processing (NLP) and full-stack web development.
 - Real-time classification of news articles into "Fake" or "Real."
 - Flask back end with an API for predictions.
